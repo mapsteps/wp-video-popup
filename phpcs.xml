@@ -1,12 +1,25 @@
 <?xml version="1.0"?>
 <ruleset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="MapSteps Coding Standards" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/PHPCSStandards/PHP_CodeSniffer/master/phpcs.xsd">
 
+	<!--
+	MapSteps' coding standard for plugins: the reference copy (PLUGIN-PLAYBOOK.md). A new plugin copies this file and
+	changes the text domain, the versions and the excluded third-party files. Page Builder Framework (theme) and its
+	Premium Add-On use the same rules.
+
+	Check: composer lint    Fix what can be fixed automatically: composer fix
+	It must pass (no findings) before committing.
+	-->
+
 	<description>MapSteps's Coding Standards.</description>
+
+	<!-- Check the whole folder. -->
+	<file>.</file>
 
 	<!-- Exclude some directories. -->
 	<exclude-pattern>*/wp-admin/*</exclude-pattern>
 	<exclude-pattern>*/wp-includes/*</exclude-pattern>
 	<exclude-pattern>*/vendor/*</exclude-pattern>
+	<exclude-pattern>*/node_modules/*</exclude-pattern>
 	<exclude-pattern>*/inc/persist-admin-notices-dismissal/*</exclude-pattern>
 
 	<!-- Only check PHP files. -->
@@ -20,6 +33,10 @@
 
 	<!-- Check up to 50 files simultaneously. -->
 	<arg name="parallel" value="50"/>
+
+	<!-- Versions the plugin supports (plugin header: Requires at least / Requires PHP). -->
+	<config name="minimum_wp_version" value="4.7"/>
+	<config name="testVersion" value="5.6-"/>
 
 
 	<!--
@@ -50,6 +67,9 @@
 
 		<exclude name="Squiz.Commenting.FileComment.Missing"/>
 		<exclude name="Squiz.Commenting.ClassComment.Missing"/>
+
+		<!-- Git turns line endings into CRLF on Windows checkouts; the repo itself stores LF. -->
+		<exclude name="Generic.Files.LineEndings"/>
 	</rule>
 
 	<rule ref="WordPress.Arrays.MultipleStatementAlignment">
@@ -58,5 +78,17 @@
 			<property name="exact" value="false" phpcs-only="true"/>
 		</properties>
 	</rule>
+
+	<!-- Every translatable text uses the plugin's text domain. -->
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array">
+				<element value="responsive-youtube-vimeo-popup"/>
+			</property>
+		</properties>
+	</rule>
+
+	<!-- Nothing that breaks on the oldest PHP the plugin supports. -->
+	<rule ref="PHPCompatibilityWP"/>
 
 </ruleset>
