@@ -4,7 +4,7 @@ Tags: video popup, video lightbox, youtube popup, vimeo popup, youtube lightbox
 Requires at least: 4.7
 Tested up to: 7.1
 Requires PHP: 5.6
-Stable tag: 3.0
+Stable tag: 3.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -202,14 +202,17 @@ To mute the video, add the `mute="1"` attribute to the shortcode like this:
 3. Build your video popup shortcode under Settings → WP Video Popup
 
 == Changelog ==
-= 3.0 November 08, 2026 =
+= 3.0.1 | December 3, 2026 =
+* New: WP Video Popup PRO is now also available as a lifetime deal: pay once, no renewals
+* Tweak: Clearer PRO notice with the current prices
+= 3.0 | November 8, 2026 =
 * Tweak: Shortcode builder remembers your last settings, with a Reset button
 * Tweak: Updated PRO upgrade notices
-= 2.11.1 November 06, 2026 =
+= 2.11.1 | November 6, 2026 =
 * New: Shortcode builder card with video link detection, options, live preview of the shortcode and one-click copy
 * Tweak: Refreshed settings page design (header, boxes, fields & buttons)
 * Tweak: Admin notices are placed using WordPress' own marker
-= 2.11 November 04, 2026 =
+= 2.11 | November 4, 2026 =
 * New: Shortcode can output its own trigger button via the text attribute, e.g. [wp-video-popup video="…" text="Watch video"]
 * New: Wrap content (e.g. an image) in the shortcode to turn it into the trigger
 * New: Getting started box with a shortcode builder on the settings page
@@ -221,80 +224,80 @@ To mute the video, add the `mute="1"` attribute to the shortcode like this:
 * Fixed: Sanitize the start attribute
 * Fixed: Don't output a broken popup if a video can't be identified
 * Tested up to WordPress 7.1
-= 2.10.4 February 19, 2026 =
+= 2.10.4 | February 19, 2026 =
 * New: Added native support for private Vimeo videos
 * Tested up to WordPress 6.9
-= 2.10.3 November 04, 2025 =
+= 2.10.3 | November 4, 2025 =
 * Fixed: Security improvements
 * Tweak: Code quality and translation consistency
-= 2.10.2 June 05, 2025 =
+= 2.10.2 | June 5, 2025 =
 * Tested up to WordPress 6.8
-= 2.10.1 August 27, 2024 =
+= 2.10.1 | August 27, 2024 =
 * Tweak: Added support for Rumble video URLs, allowing users to provide the video URL directly instead of the embed URL
-= 2.10 August 23, 2024 =
+= 2.10 | August 23, 2024 =
 * New: Added support for Rumble videos
 * Tested up to WordPress 6.6
-= 2.9.7 May 10, 2024 =
+= 2.9.7 | May 10, 2024 =
 * Tested up to WordPress 6.5
-= 2.9.6 December 01, 2023 =
+= 2.9.6 | December 1, 2023 =
 * Tested up to WordPress 6.4
-= 2.9.5 April 17, 2023 =
+= 2.9.5 | April 17, 2023 =
 * Tested up to WordPress 6.2
 * Minor tweaks & improvements
-= 2.9.4 November 11, 2022 =
+= 2.9.4 | November 11, 2022 =
 * Tested up to WordPress 6.1
 * Removed deprecated webkitallowfullscreen & mozallowfullscreen
-= 2.9.3 July 01, 2022 =
+= 2.9.3 | July 1, 2022 =
 * Tested up to WordPress 6.0
-= 2.9.2 March 02, 2022 =
+= 2.9.2 | March 2, 2022 =
 * Tested up to WordPress 5.9
 * Updated plugin description
-= 2.9.1 March 15, 2021 =
+= 2.9.1 | March 15, 2021 =
 * Slight improvements to the settings page design
 * Tested up to WordPress 5.7
-= 2.9 February 23, 2021 =
+= 2.9 | February 23, 2021 =
 * Refactored settings page design
-= 2.8.1 December 04, 2020 =
+= 2.8.1 | December 4, 2020 =
 * WordPress 5.6 compatibility
 * Minor tweaks & improvements
-= 2.8 June 17, 2020 =
+= 2.8 | June 17, 2020 =
 * Maintenance release
-= 2.7 October 15, 2019 =
+= 2.7 | October 15, 2019 =
 * New: Added support for portrait videos (Vimeo). To declare a vertical Vimeo video, simply add the `portrait="1"` parameter to your shortcode.
-= 2.6 September 26, 2019 =
+= 2.6 | September 26, 2019 =
 * Code improvements
-= 2.5.1 September 16, 2019 =
+= 2.5.1 | September 16, 2019 =
 * Fixed: Safari full-screen mode doesn't work
-= 2.5 August 27, 2019 =
+= 2.5 | August 27, 2019 =
 * New: youtube-nocookie.com support
 * Deprecated: vimeo="1" parameter to declare a Vimeo video. No longer required. We now check that for you in the background.
 * Tweak: Improved backwards compatibility
 * Overall code improvements
-= 2.4 April 8, 2019 =
+= 2.4 | April 8, 2019 =
 * Tweak: Added allow="autoplay" parameter to iframe to allow autoplay in Chrome (thanks @owenmack)
 * Fixed: A bug where URL parameters weren't added properly using shortcode attributes
 * Fixed: Vimeo video was not muted with mute="1"
 * Deprecated: hide-related shortcode attribute
-= 2.3 December 12, 2018 =
+= 2.3 | December 12, 2018 =
 * New: Shortcode attributes to add URL parameters (mute, hide-related, start)
 * Tweak: Updated PAnD to the latest version
 * Tested up to WordPress 5.0
-= 2.2 September 23, 2018 =
+= 2.2 | September 23, 2018 =
 * New: Filter to add attributes to the embed-URL
-= 2.1 September 4, 2018 =
+= 2.1 | September 4, 2018 =
 * New: Minor tweaks & improvements
-= 2.0 August 25, 2018 =
+= 2.0 | August 25, 2018 =
 * New: Shortcode has changed to [wp-video-popup video="link-to-your-video"] for YouTube videos and [wp-video-popup vimeo="1" video="link-to-your-video"] for vimeo videos
 * New: Instead of the embed-URL, the direct YouTube/Vimeo video link can now be used in the shortcode
 * Fixed: Nesting the shortcode causes other elements overlapping the lightbox
 * 100% backwards compatibility
 * Minor CSS tweaks and improvements
-= 1.1.2 05/16/2017 =
+= 1.1.2 | May 16, 2017 =
 * Removed admin notice
 * Updated plugin description
-= 1.1.1 05/20/2017 =
+= 1.1.1 | May 20, 2017 =
 * New: Elementor support – by adding !important to the video iframe width and max-width attributes to prevent Elementor (and others) from overriding.
-= 1.1 02-27-2017 =
+= 1.1 | February 27, 2017 =
 * Stability & maintenance release
 * New: Use ESC-key on your keyboard to close the popup
 = 1.0.1 =

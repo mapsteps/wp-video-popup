@@ -3,7 +3,7 @@
  * Plugin Name: WP Video Popup
  * Plugin URI: https://wp-video-popup.com
  * Description: Add a YouTube, Vimeo or Rumble video popup to WordPress. Lightweight, privacy-friendly lightbox that works with any page builder.
- * Version: 3.0
+ * Version: 3.0.1
  * Requires at least: 4.7
  * Requires PHP: 5.6
  * Author: David Vongries
@@ -20,7 +20,7 @@ defined( 'ABSPATH' ) || die( "Can't access directly" );
 // Plugin constants.
 define( 'WP_VIDEO_POPUP_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'WP_VIDEO_POPUP_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
-define( 'WP_VIDEO_POPUP_PLUGIN_VERSION', '3.0' );
+define( 'WP_VIDEO_POPUP_PLUGIN_VERSION', '3.0.1' );
 define( 'WP_VIDEO_POPUP_PLUGIN_BASENAME', plugin_basename( __FILE__ ) );
 
 // Clean up behind us.
@@ -53,11 +53,11 @@ function wp_video_popup_pro_ad() {
 					<?php esc_html_e( 'Welcome to WP Video Popup!', 'responsive-youtube-vimeo-popup' ); ?>
 				</h2>
 				<p>
-					<?php echo wp_kses_post( __( 'Thank you for downloading WP Video Popup! As a valued customer you can get <strong style="color: tomato">60% off WP Video Popup PRO</strong> for a limited time, automatically applied at checkout. Grab it while it lasts.', 'responsive-youtube-vimeo-popup' ) ); ?>
+					<?php echo wp_kses_post( __( 'Thanks for using WP Video Popup! Need more than one popup per page, video galleries or end screens? <strong>PRO starts at $39 a year</strong>, or get the <strong>lifetime deal for $159</strong>: pay once, no renewals.', 'responsive-youtube-vimeo-popup' ) ); ?>
 				</p>
 				<p>
 					<a href="<?php echo esc_url( admin_url( 'options-general.php?page=wp-video-popup' ) ); ?>" class="button"><?php esc_html_e( 'Learn more', 'responsive-youtube-vimeo-popup' ); ?></a>
-					<a href="https://wp-video-popup.com/pricing/?utm_source=repository&utm_medium=admin_notice&utm_campaign=wp_video_popup" target="_blank" class="button button-primary"><?php esc_html_e( 'Get WP Video Popup PRO - 60% off!', 'responsive-youtube-vimeo-popup' ); ?></a>
+					<a href="https://wp-video-popup.com/pricing/?utm_source=repository&utm_medium=admin_notice&utm_campaign=wp_video_popup" target="_blank" class="button button-primary"><?php esc_html_e( 'See WP Video Popup PRO', 'responsive-youtube-vimeo-popup' ); ?></a>
 				</p>
 			</div>
 		</div>
