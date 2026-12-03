@@ -204,7 +204,7 @@ To mute the video, add the `mute="1"` attribute to the shortcode like this:
 == Changelog ==
 = 3.0.1 | December 3, 2026 =
 * New: WP Video Popup PRO is now also available as a lifetime deal: pay once, no renewals
-* Tweak: Clearer PRO notice with the current prices
+* Tweak: Clearer PRO notices with the current prices
 = 3.0 | November 8, 2026 =
 * Tweak: Shortcode builder remembers your last settings, with a Reset button
 * Tweak: Updated PRO upgrade notices
