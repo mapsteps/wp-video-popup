@@ -57,7 +57,7 @@ function wp_video_popup_pro_ad() {
 				</p>
 				<p>
 					<a href="<?php echo esc_url( admin_url( 'options-general.php?page=wp-video-popup' ) ); ?>" class="button"><?php esc_html_e( 'Learn more', 'responsive-youtube-vimeo-popup' ); ?></a>
-					<a href="https://wp-video-popup.com/pricing/?utm_source=repository&utm_medium=admin_notice&utm_campaign=wp_video_popup" target="_blank" class="button button-primary"><?php esc_html_e( 'See WP Video Popup PRO', 'responsive-youtube-vimeo-popup' ); ?></a>
+					<a href="https://wp-video-popup.com/pricing/?utm_source=repository&utm_medium=admin_notice&utm_campaign=wp_video_popup" target="_blank" class="button button-primary"><?php esc_html_e( 'Get WP Video Popup PRO', 'responsive-youtube-vimeo-popup' ); ?></a>
 				</p>
 			</div>
 		</div>
